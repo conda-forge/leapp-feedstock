@@ -1,6 +1,6 @@
 context:
   name: leapp
-  version: "0.8.1"
+  version: "0.8.2"
   build_number: 0
 
 package:
@@ -10,7 +10,7 @@ package:
 source:
   # Only 0.7.2 uses the accidental release-v tag prefix.
   url: https://github.com/nvidia-isaac/leapp/releases/download/${{ 'release-v0.7.2' if version == '0.7.2' else 'v' ~ version }}/leapp-${{ version }}.tar.gz
-  sha256: 3caa8d275eadfd788aa20f59bad8c011d42619df26abef362c2e8890c23571f3
+  sha256: f8d450c91bf9663d2f641b27a5f58325d28035838af991f7da42da61d11ed476
 
 build:
   noarch: python
